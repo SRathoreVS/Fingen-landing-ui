@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@keyframes navRoll {
+  0% {
+    transform: perspective(500px) rotateX(0deg);
+  }
+  50% {
+    transform: perspective(500px) rotateX(90deg);
+  }
+  100% {
+    transform: perspective(500px) rotateX(0deg);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
